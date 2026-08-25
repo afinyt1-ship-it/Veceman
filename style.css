@@ -1,0 +1,252 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Fredoka', sans-serif;
+}
+
+body {
+  background-color: #8b5cf6;
+  color: #1e1b4b;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Navigasi Pindah Halaman */
+.page {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+.page.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ----------------------------------
+   PAGE 1: LANDING PAGE (FUN POP-ART)
+---------------------------------- */
+#page-landing {
+  background-color: #a3e635; /* Hijau lime */
+  overflow: hidden;
+}
+
+/* Efek Pancaran Sinar (Sunburst) dari Gambar Logo */
+.sunburst {
+  position: absolute;
+  width: 200vmax;
+  height: 200vmax;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: repeating-conic-gradient(
+    #a3e635 0deg 15deg,
+    #8b5cf6 15deg 30deg
+  );
+  z-index: 1;
+}
+
+.landing-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 24px;
+  border: 4px solid #000;
+  box-shadow: 8px 8px 0px #000;
+  max-width: 90%;
+  width: 400px;
+}
+
+.landing-title {
+  font-family: 'Bungee', cursive;
+  font-size: 2.3rem;
+  color: #ec4899; /* Pink Ceria */
+  text-shadow: 3px 3px 0px #000;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.landing-date {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1e1b4b;
+  background-color: #a3e635;
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 12px;
+  border: 2px solid #000;
+}
+
+.btn-landing {
+  font-family: 'Bungee', cursive;
+  background-color: #ec4899;
+  color: #ffffff;
+  border: 3px solid #000;
+  padding: 14px 40px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 5px 5px 0px #000;
+  transition: all 0.15s ease-in-out;
+}
+
+.btn-landing:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #000;
+  background-color: #f43f5e;
+}
+
+.btn-landing:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000;
+}
+
+/* ----------------------------------
+   PAGE 2: FORM PEMBELIAN
+---------------------------------- */
+#page-form {
+  background: repeating-conic-gradient(
+    #8b5cf6 0deg 15deg,
+    #7c3aed 15deg 30deg
+  );
+  padding: 20px 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  padding: 20px;
+  z-index: 2;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 20px;
+  border: 4px solid #000;
+  box-shadow: 8px 8px 0px #000;
+}
+
+.form-title {
+  font-family: 'Bungee', cursive;
+  text-align: center;
+  font-size: 1.4rem;
+  color: #ec4899;
+  text-shadow: 2px 2px 0px #000;
+  margin-bottom: 18px;
+}
+
+.stock-box {
+  background-color: #a3e635;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 3px solid #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.stock-box strong {
+  font-family: 'Bungee', cursive;
+  font-size: 1.5rem;
+  color: #8b5cf6;
+  text-shadow: 1px 1px 0px #000;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #1e1b4b;
+  text-transform: uppercase;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 3px solid #000;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+}
+
+input:focus, select:focus {
+  background-color: #f1f5f9;
+  border-color: #ec4899;
+}
+
+.btn {
+  font-family: 'Bungee', cursive;
+  width: 100%;
+  padding: 14px;
+  background-color: #ec4899;
+  color: white;
+  border: 3px solid #000;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0px #000;
+  margin-top: 10px;
+  transition: all 0.15s ease;
+}
+
+.btn:hover {
+  background-color: #f43f5e;
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000;
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000;
+}
+
+.btn:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.message {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 3px solid #000;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.message.success { background-color: #86efac; color: #064e3b; }
+.message.error { background-color: #fca5a5; color: #7f1d1d; }
+.hidden { display: none; }
+/* Tampilan Tombol saat Tiket Semua Sesi Habis */
+.btn-landing.sold-out {
+  background-color: #64748b !important;
+  color: #cbd5e1 !important;
+  cursor: not-allowed;
+  box-shadow: 4px 4px 0px #000;
+}
+
+.btn-landing.sold-out:hover {
+  transform: none;
+  background-color: #64748b !important;
+  box-shadow: 4px 4px 0px #000;
+}
